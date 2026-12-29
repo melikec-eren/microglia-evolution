@@ -207,9 +207,6 @@ The macrophage comparison draws its two species from separate submissions, so
 a technical difference between them could resemble a species difference. The
 marmoset control above limits but does not remove this concern.
 
-Whether the primate and rodent difference extends beyond myeloid cells to
-other tissues is untested here.
-
 The tissue comparison uses one replicate set per organ at adult stages only,
 and the developmental series was not otherwise used. Whether the general
 primate and rodent difference reflects biology, annotation quality or genome
