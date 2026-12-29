@@ -172,6 +172,24 @@ cannot be an artefact confined to the human samples.
 The mitochondrial difference is therefore better described as a property of
 primate macrophages than of primate microglia.
 
+### Is it specific to myeloid cells?
+
+It is not. Adult heart, kidney and liver from human, rhesus macaque, mouse and
+rat, profiled in a single study with one pipeline (Cardoso-Moreira et al.,
+Nature 2019; ArrayExpress E-MTAB-6814, E-MTAB-6813, E-MTAB-6798 and
+E-MTAB-6811), give a primate versus rodent contrast that correlates with the
+microglial contrast at r = 0.266 across 403 orthologues (p = 6e-08). The
+macaque versus mouse comparison reaches r = 0.326. Sheep and hamster contrasts
+give r = 0.008 and r = 0.015, inside a shuffled gene null of plus or minus
+0.09.
+
+The two datasets share no samples and come from different laboratories, so the
+agreement is not a technical signature of one study. The mitochondrial
+difference between primates and rodents is therefore general: it is present in
+non-immune tissue at a magnitude comparable to microglia and to peripheral
+macrophages. What the main analysis detected in microglia is a reflection of
+that general difference rather than a property of microglia.
+
 ### Limitations of the follow-up analyses
 
 The exact grouping test is sensitive to how orthologues are matched. Matching
@@ -191,6 +209,11 @@ marmoset control above limits but does not remove this concern.
 
 Whether the primate and rodent difference extends beyond myeloid cells to
 other tissues is untested here.
+
+The tissue comparison uses one replicate set per organ at adult stages only,
+and the developmental series was not otherwise used. Whether the general
+primate and rodent difference reflects biology, annotation quality or genome
+assembly differences is not resolved here.
 
 ## Author
 
