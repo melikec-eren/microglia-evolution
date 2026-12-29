@@ -1,6 +1,3 @@
-# microglia-evolution
-Conserved and divergent mitochondrial programmes in microglia across species, using public data
-
 # Microglia across species
 
 Is the way microglia spend their mitochondrial budget conserved across evolution?
