@@ -72,7 +72,7 @@ assembly machinery is higher, a dissociation a simple global artefact would not 
 The margin is modest: 8 separations against 5 for the best random split, on an expectation
 of about 3. More importantly, "primate" is not only a clade here. The human samples come
 from surgically resected brain tissue and the others from healthy animals, so sample
-provenance is confounded with phylogeny and cannot be separated in this dataset. Scores are
+provenance is confounded with phylogeny and cannot be separated in this dataset. It is tested directly in the follow-up analyses below. Scores are
 relative within MitoCarta and say nothing about mitochondrial mass. Most species contribute
 three samples, so within-species variance is barely estimated.
 
@@ -172,7 +172,7 @@ cannot be an artefact confined to the human samples.
 The mitochondrial difference is therefore better described as a property of
 primate macrophages than of primate microglia.
 
-### Limitations
+### Limitations of the follow-up analyses
 
 The exact grouping test is sensitive to how orthologues are matched. Matching
 on gene symbols gives 405 genes across 51 pathways, with 8 pathways separated,
