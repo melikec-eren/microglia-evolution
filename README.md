@@ -88,6 +88,110 @@ three samples, so within-species variance is barely estimated.
 The pathway scoring approach and the mitochondrial allocation signature tested here were
 developed in [microglia-mitochondria](https://github.com/melikec-eren/microglia-mitochondria).
 
+## Follow-up analyses
+
+Three questions left open by the main analysis, each tested against the data.
+
+### Does the primate difference come from how the tissue was obtained?
+
+The human microglia in this dataset come from surgical resections, while the
+animals were perfused normally. If surgical stress drove the result, human
+should behave as an outlier and the signal should disappear without it.
+
+With human removed, macaque and marmoset separate 9 of 51 pathways, ranking
+third of the 15 possible two-species groupings (exact p = 0.200). This is not
+significant, and with only two species the smallest attainable p is 0.067, so
+the test is underpowered rather than negative. The direction is preserved:
+proteases, the TCA cycle, protein homeostasis and protein import are lower in
+the two non-human primates, and folate and one-carbon metabolism and amino
+acid metabolism are higher, as in the full analysis.
+
+Four further checks argue against the confound. Dropping human changes the
+pathway effect vector least of the three primates (r = 0.895, against 0.835
+for macaque and 0.863 for marmoset), so human is the primate that carries the
+least of the signal. Human is the most extreme species on only 4 of 51
+pathways, behind sheep (11), hamster (10) and rat (10), and its mean absolute
+z score sits mid-table. On stress and damage pathways human is consistently
+low rather than high: reactive oxygen species and glutathione metabolism
+-1.44, heme synthesis -1.32, detoxification -1.02, autophagy -0.90, apoptosis
+-0.69, which is the opposite of what surgical injury would produce, and
+macaque follows the same direction. Finally, removing each species' global
+offset leaves the exact test unchanged.
+
+Tissue provenance does not explain the result. The honest limit is that
+without human the test cannot reach significance, so the finding is not shown
+to be independent of the human samples, only not driven by them.
+
+### Is the difference spread across each pathway or carried by a few genes?
+
+It is carried by a few genes. In the two largest separating pathways, gene
+level concordance is at background: 53.9 per cent of 102 genes in
+mitochondrial central dogma and 57.1 per cent of 63 genes in translation go in
+the pathway's direction, against a 46.7 per cent background. The small
+pathways that are individually significant overlap heavily, sharing 12 to 18
+genes between proteases, protein homeostasis and protein import, so they are
+not independent findings.
+
+No single gene is responsible. Removing Htra2 leaves 6 of 51 pathways
+separated, removing Mrpl54 leaves 7, removing both leaves 6, and the primate
+grouping stays top in each case. Removing the ten genes with the largest
+primate effect collapses the result to 3 of 51 (rank 13 of 35, p = 0.371), but
+that selection is circular, since those genes define the contrast.
+
+Two controls show the collapse is not a general fragility. Across 200 random
+removals of ten genes the primate grouping stays top in 94 per cent of draws
+and never falls to rank 13 or worse. Removing the ten most variable genes
+across species, or the ten genes carrying the rodent contrast, leaves 7 of 51
+separated with the primate grouping still top; only one gene is shared between
+the rodent list and the primate list.
+
+The signature therefore rests on roughly ten orthologues: Abat, Sfxn5, Plscr3,
+Aass, Acsm5, Mthfd1l, Myo19, Mrpl54, Htra2 and Agmat. It should be described
+as a narrow signature, not as a coordinated pathway-wide shift.
+
+### Is the signature specific to microglia?
+
+It is not. The primate contrast was compared with an independent human versus
+mouse contrast in macrophages outside the brain, using uninfected control
+samples only: human alveolar and monocyte-derived macrophages (GSE236156),
+mouse alveolar macrophages (GSE212203) and mouse bone marrow-derived
+macrophages (GSE162620).
+
+Over 360 orthologues the two contrasts correlate at r = 0.283 (Spearman
+0.266). Six of the ten signature genes are measured in all three macrophage
+tables, and all six run in the same direction as in microglia (binomial
+p = 0.031).
+
+The correlation is specific to the primate and rodent axis. A sheep contrast
+gives r = -0.038 and a hamster contrast r = -0.069, both inside a shuffled
+gene null of plus or minus 0.11, while human versus mouse gives +0.342 and
+human versus all rodents +0.273. The marmoset versus mouse contrast gives
++0.246 while sharing no samples with the macrophage data, so the shared signal
+cannot be an artefact confined to the human samples.
+
+The mitochondrial difference is therefore better described as a property of
+primate macrophages than of primate microglia.
+
+### Limitations
+
+The exact grouping test is sensitive to how orthologues are matched. Matching
+on gene symbols gives 405 genes across 51 pathways, with 8 pathways separated,
+the primate grouping ranked first and no tie, so p = 0.029. Adding Ensembl
+orthologue identifiers gives 512 genes across 58 pathways, with 10 pathways
+separated, but a rodent and sheep grouping separates 10 as well, so the
+tie-inclusive p is 0.057. The result should be read as suggestive rather than
+established.
+
+Replicates were collapsed to one profile per species before scoring, so no
+per-gene uncertainty is available.
+
+The macrophage comparison draws its two species from separate submissions, so
+a technical difference between them could resemble a species difference. The
+marmoset control above limits but does not remove this concern.
+
+Whether the primate and rodent difference extends beyond myeloid cells to
+other tissues is untested here.
+
 ## Author
 
 Melike Cansel Eren, ORCID [0000-0001-8629-6145](https://orcid.org/0000-0001-8629-6145)
