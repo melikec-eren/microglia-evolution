@@ -51,6 +51,8 @@ metabolism vary least between species.
 
 ## A phylogenetic signal among mammals
 
+![All 35 three-against-four splits of the seven mammals](primate_grouping_test.png)
+
 Restricting to the seven mammals, where orthology is most reliable, gives 405 MitoCarta
 genes measured in all of them and 51 pathways to score.
 
