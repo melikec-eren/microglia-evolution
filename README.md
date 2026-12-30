@@ -80,6 +80,10 @@ provenance is confounded with phylogeny and cannot be separated in this dataset.
 relative within MitoCarta and say nothing about mitochondrial mass. Most species contribute
 three samples, so within-species variance is barely estimated.
 
+## Code
+
+The scoring, the nulls and the power calculations come from [mitoscore](https://github.com/melikec-eren/mitoscore), a small tested package pulled out of this work.
+
 ## Public data
 
 - Microglia across nine species: GEO GSE134706
