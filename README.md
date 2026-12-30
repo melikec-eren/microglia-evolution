@@ -82,8 +82,7 @@ three samples, so within-species variance is barely estimated.
 
 ## Public data
 
-- Microglia across nine species: GEO
-  [GSE134706](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE134706)
+- Microglia across nine species: GEO GSE134706
 - Orthologues: Ensembl BioMart
 - MitoCarta 3.0, Broad Institute
 
