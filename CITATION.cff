@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this analysis, please cite it as below."
+title: "Microglia across species: conserved and divergent mitochondrial programmes"
+abstract: >
+  Tests whether the mitochondrial allocation profile of microglia is conserved across
+  nine species, and whether the primate difference is specific to microglia. It is not:
+  the same contrast appears in peripheral macrophages and in non-immune tissue.
+type: software
+authors:
+  - family-names: Eren
+    given-names: Melike Cansel
+    orcid: "https://orcid.org/0000-0001-8629-6145"
+repository-code: "https://github.com/melikec-eren/microglia-evolution"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-30"
+keywords:
+  - microglia
+  - mitochondria
+  - comparative transcriptomics
+  - evolution
+  - orthologues
