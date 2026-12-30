@@ -1,5 +1,7 @@
 # Microglia across species
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25788946.svg)](https://doi.org/10.5281/zenodo.25788946)
+
 Is the way microglia spend their mitochondrial budget conserved across evolution?
 
 **Status:** first pass complete. The allocation profile is broadly conserved across nine
