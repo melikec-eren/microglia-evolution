@@ -6,7 +6,7 @@ Is the way microglia spend their mitochondrial budget conserved across evolution
 species; a phylogenetic signal is present among mammals; an apparent respiratory chain
 gradient across species turned out to be an artefact of gene symbol matching.
 
-## Data
+## Data 
 
 Microglia were profiled across nine species spanning more than 450 million years of
 evolution by Geirsdottir et al. (Cell, 2019), with a separate count table per species
